@@ -8,4 +8,4 @@ You can find the output frames in Tutorial3/MainFrameDetection/Output/realFrames
 
 Sample output below for this question:
 
-[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial3/MainFrameDetection/Output/consoleOutputFinal.jpg]]
+[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial3/MainFrameDetection/Output/consoleOutput.jpg]]
