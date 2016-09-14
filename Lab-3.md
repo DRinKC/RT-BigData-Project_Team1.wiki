@@ -2,7 +2,7 @@
 
 ## Question 1
 
-The program takes in the key frames from question 2 (below) and acquires image tags from Clarifai and applies them to the appropriate frames then displays the resulting video. Note: for the proper sorting of the frames the images in the "frames" directory must be named in a sequential 3 digit format i.e. 001.jpg, 002.jpg, etc. 
+The program takes in the all the frames and the key frames from question 2 (below) and acquires image tags from Clarifai and applies them to the appropriate frames then displays the resulting video. Note: for the proper sorting of the frames the images in the "frames" directory must be named in a sequential 3 digit format i.e. 001.jpg, 002.jpg, etc. 
 
 ## Question 2 
 
