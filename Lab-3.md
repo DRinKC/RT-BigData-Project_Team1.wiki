@@ -6,4 +6,4 @@ Assumptions: User must input the original time length (in seconds) of original v
 
 Sample output below for this question:
 
-[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial3/MainFrameDetection/Output/consoleOutput.jpg]]
+[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial3/MainFrameDetection/Output/consoleOutput2.jpg]]
