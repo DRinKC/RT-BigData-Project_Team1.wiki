@@ -21,7 +21,7 @@ Detection of White Blood Cell:
 Classification seems to perform very well, however. We combined feature data of white blood cells, budding yeast cells and sea lions and test both Random Forest and Decision Tree algorithms on their ability to classify each accurately. Below is the output of both algorithms, which indicate good performance, most likely due to the objects themselves being quite distinct from each other.
 
 Random Forest Output: 
-[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial5/Output/RF_output.txt]]
+[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial5/Output/RF_output.jpg]]
 
 Decision Tree Output: 
-[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial5/Output/DT_output.txt]]
+[[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial5/Output/DT_output.jpg]]
