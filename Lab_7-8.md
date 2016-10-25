@@ -4,3 +4,6 @@ In this lab we created an application that will take metadata and features into 
 
 ![](https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial%207%20%26%208/topologypic.png)
 _Figure 1. A picture of our storm topology_
+
+![](https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial%207%20%26%208/mongo.png)
+_Figure 2. A picture of the final data sent to mongo_
