@@ -6,6 +6,6 @@ Here is the Storm UI showing the 4 classes. Note: This is being run locally, and
 
 [[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial10/ImageClassTopology.png]]
 
-We can see sending the data, which contain feature data of a yeast cell, made it to Storm and was processed correctly, as we can see the output in MongoDB shown below.
+We can see that the data, which contain feature data of a yeast cell, made it to Storm and was processed correctly, as we can see the output in MongoDB shown below.
 
 [[https://github.com/DRinKC/RT-BigData-Project_Team1/blob/master/Tutorial10/MLabImageClassData.png]]
